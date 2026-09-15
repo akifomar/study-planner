@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A focused, local-first study planner for turning a busy week into one clear next step.">
+  <title>Study Sprint — One clear next step</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"></span>study sprint</a>
+      <span class="topbar-note">Local-first · no account needed</span>
+    </header>
+
+    <section class="hero" id="top" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">Tuesday · 15 September</p>
+        <h1 id="title">Make the next<br><em>step obvious.</em></h1>
+        <p class="hero-copy">A calm place to turn coursework, practice, and projects into a short list you can actually finish.</p>
+      </div>
+      <div class="focus-note">
+        <span class="focus-label">Today’s cue</span>
+        <strong>Progress beats a perfect plan.</strong>
+        <span>Pick one thing. Give it 25 minutes.</span>
+      </div>
+    </section>
+
+    <section class="planner" aria-labelledby="planner-title">
+      <div class="planner-head">
+        <div>
+          <p class="eyebrow">Your sprint</p>
+          <h2 id="planner-title">Small wins, stacked.</h2>
+        </div>
+        <div class="progress-wrap" aria-label="Study progress">
+          <span id="progress-label">0 of 0 complete</span>
+          <span class="progress-track"><span id="progress-bar"></span></span>
+        </div>
+      </div>
+
+      <div class="planner-grid">
+        <section class="task-panel" aria-labelledby="task-title">
+          <div class="panel-head">
+            <h3 id="task-title">This week</h3>
+            <span class="panel-hint">Click a task when it’s done</span>
+          </div>
+          <ul class="task-list" id="task-list" aria-live="polite"></ul>
+          <form class="add-task" id="task-form">
+            <label class="sr-only" for="task-input">Add a study task</label>
+            <input id="task-input" type="text" maxlength="80" placeholder="Add a study task…" autocomplete="off">
+            <button type="submit" aria-label="Add task">+</button>
+          </form>
+        </section>
+
+        <aside class="block-panel">
+          <p class="eyebrow">Suggested block</p>
+          <div class="timer-face" aria-hidden="true"><span>25</span><small>MIN</small></div>
+          <h3>One focused block</h3>
+          <p>Close the extra tabs, choose one task, and start before you feel ready.</p>
+          <button class="start-button" type="button" id="start-button">Start a block <span aria-hidden="true">↗</span></button>
+          <p class="timer-status" id="timer-status" role="status">Ready when you are.</p>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Tasks stay in this browser.</span>
+      <button type="button" id="reset-button">Reset sample tasks</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
